@@ -26,7 +26,7 @@ Meu interesse por ciência de dados veio ao cursar matérias de **Inteligência 
 
 ## 🇺🇸 English
 
-## Hi there 👋
+### Hi there 👋
 
 Currently pursuing a degree in **Computer Science** at the University of Brasília (UnB), with a focus on **data**: understanding the stories data tells, asking the right questions, and interpreting it to gain insight into reality.
 
