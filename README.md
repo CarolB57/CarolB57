@@ -20,7 +20,7 @@ Meu interesse por ciência de dados veio ao cursar matérias de **Inteligência 
 - [**Aplicação de Modelos de Regressão para Predição de Notas de Matemática no ENEM 2023**](https://github.com/CarolB57/notas-matematica-ENEM-2023): Variáveis socioeconômicas explicam **cerca de 30% da variação das notas**, e modelos mais flexíveis quase não superam o modelo linear. Isso indica que o limite de desempenho está nas variáveis disponíveis, e não na escolha do modelo de aprendizado de máquina.
 - [**Análise Descritiva da Evasão em Cursos de Computação no Brasil**]([CarolB57/evasao-computacao-brasil](https://github.com/CarolB57/evasao-computacao-brasil)): Rede de ensino, modalidade e composição de gênero das turmas estão ligadas à evasão: o abandono é maior na rede privada, no EAD e em turmas com pouca presença feminina.
 
-**📫 Contato:**  [Email](mailto:%5Bcaroline.bohadana@aluno.unb.br%5D)\
+📫 [**Email**](mailto:%5Bcaroline.bohadana@aluno.unb.br%5D)\
 🚀 [**LinkedIn**](https://www.linkedin.com/in/caroline-bohadana-rodrigues-viana-873818458/)
 
 ---
@@ -45,6 +45,6 @@ My interest in data science was sparked while taking courses on **Artificial Int
 - [**Application of Regression Models for Predicting Mathematics Scores in the 2023 ENEM**](https://github.com/CarolB57/notas-matematica-ENEM-2023): Socioeconomic variables explain **about 30% of the variation in test scores**, and more flexible models barely outperform the linear model. This indicates that the limit on performance lies in the available variables, rather than in the choice of machine learning model.
 - [**Descriptive Analysis of Attrition in Computing Programs in Brazil**](https://claude.ai/chat/link): The type of educational institution, the mode of study, and the gender composition of classes are linked to dropout rates: attrition is higher in the private sector, in distance learning programs, and in classes with low female representation.
 
-**📫 Contact:** [Email](mailto:caroline.bohadana@aluno.unb.br)\
+📫 [**Email**](mailto:caroline.bohadana@aluno.unb.br)\
 🚀 [**LinkedIn**](https://www.linkedin.com/in/caroline-bohadana-rodrigues-viana-873818458/)
 
