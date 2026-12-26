@@ -21,6 +21,7 @@ Meu interesse por ciência de dados veio ao cursar matérias de **Inteligência 
 - [**Análise Descritiva da Evasão em Cursos de Computação no Brasil**]([CarolB57/evasao-computacao-brasil](https://github.com/CarolB57/evasao-computacao-brasil)): Rede de ensino, modalidade e composição de gênero das turmas estão ligadas à evasão: o abandono é maior na rede privada, no EAD e em turmas com pouca presença feminina.
 
 **📫 Contato:**  [Email](mailto:%5Bcaroline.bohadana@aluno.unb.br%5D)
+**🚀 LinkedIn** [LinkedIn](https://www.linkedin.com/in/caroline-bohadana-rodrigues-viana-873818458/)
 
 ---
 
@@ -45,4 +46,5 @@ My interest in data science was sparked while taking courses on **Artificial Int
 - [**Descriptive Analysis of Attrition in Computing Programs in Brazil**](https://claude.ai/chat/link): The type of educational institution, the mode of study, and the gender composition of classes are linked to dropout rates: attrition is higher in the private sector, in distance learning programs, and in classes with low female representation.
 
 **📫 Contact:** [Email](mailto:caroline.bohadana@aluno.unb.br)
+**🚀 LinkedIn** [LinkedIn](https://www.linkedin.com/in/caroline-bohadana-rodrigues-viana-873818458/)
 
